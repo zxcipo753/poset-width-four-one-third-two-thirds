@@ -1,0 +1,19 @@
+# Python / Node / LaTeX build artifacts
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# Companion higher-delay certificate archives and release tarballs
+verification/certs_branch2/
+*.tar
+*.tar.gz

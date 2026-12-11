@@ -1,0 +1,58 @@
+{
+  "metadata": {
+    "resource_type": {"id": "publication-preprint"},
+    "title": "Delay-one reductions, period-two closure, and 3-semiorder cap theorems for the 1/3-2/3 conjecture in width four",
+    "creators": [
+      {
+        "person_or_org": {
+          "type": "personal",
+          "given_name": "Qian",
+          "family_name": "Peng",
+          "identifiers": [
+            {"scheme": "orcid", "identifier": "0009-0009-2486-2485"}
+          ]
+        },
+        "affiliations": []
+      },
+      {
+        "person_or_org": {
+          "type": "personal",
+          "given_name": "Peiwei",
+          "family_name": "Wu",
+          "identifiers": [
+            {"scheme": "orcid", "identifier": "0009-0008-3096-1669"}
+          ]
+        },
+        "affiliations": []
+      }
+    ],
+    "publisher": "Zenodo",
+    "publication_date": "2026-12-12",
+    "version": "1.0.0",
+    "description": "<p>We establish structural reductions, exact delay-one exclusions, complete bounded-band period-two bulk closure, finite excess bounds, and weighted 3-semiorder cap theorems for the 1/3-2/3 conjecture in finite and periodic partially ordered sets of width at most four. First, we eliminate all seven three-maximal three-rival higher-delay beginnings (delays 5 through 11) unconditionally, reducing both ends of every reduced finite width-four counterexample to the two delay-one roots 1/0,0,1,1 and 1/0,0,1,1,1; we prove universal majority-order bandwidth W = 2^764, exterior-chain bound l < 2^184 with r_0 > 117/400, sharp delay-one total variation stability, and a refined Felsner-Trotter expected-rank gap inequality. Second, under singleton exteriors with the exposed heads as residual minima, we unconditionally eliminate both delay-one roots for head-only ideals across arbitrary shared successors and branching, exclude all five nonsaturated profiles (2,0), (2,1), (2,2), (3,0), and (3,1) for arbitrary ideals, eliminate exterior case A and free subcase B1, and reduce gated subcase B1 to a single majority orientation. Third, we prove the marked-first common-pair tilt theorem for every finite nonchain of width two across all 0 < r < 1 (analytically for n >= 17 and by exact enumeration of all 13,402,696 Catalan bands for 2 <= n <= 16), extend it to disconnected caps and connected reverse-minimum regimes of widths three and four, and exhibit sharp suffix-horizon and 403-point depth-1 obstructions. Fourth, via a negative rank-moment inequality and Airy-order free four-chain confinement (with finite entropy threshold e(P) < 3.634^n), we close every naturally indexed bounded-band period-two order of width four in its stationary bulk law (subsuming unit-translation orders with 1673/5000 < Pr(i+1 < i) <= 1 - e^-1), construct an unbounded-band period-two order with no balanced fixed-pair limit (within-orbit reversals converging to 1/(phi^2 + 1) < 1/3), prove that every finite reduced width-four counterexample has excess E >= 8, certify all 90,738 seven-label width-four defect cores in step-2 and step-3 semiorder backgrounds, and close bounded-band period-three orders through span seven with an explicit finite span bound. Fifth, for finite caps grafted onto a homogeneous 3-semiorder tail, we characterize the exact four-inequality seam cone, exclude four of the seven exhaustive width-four boundary families unconditionally (XYTT, XYT, XXYT, XYYT), prove a sharp full-cap Cauchy-Schwarz scan inequality with constant C_lc = 1 + 1/(3(log 3 - 1)), universal adjacent barycenter gap bound <= 2^33, and cover-release floor h_u > 2^-35, and construct explicit wandering-vertex caps showing that local seam and distinguished-vertex comparisons cannot close the remaining three shared-maximum families. The unrestricted finite width-four conjecture remains open.</p>",
+    "subjects": [
+      {"subject": "Finite posets"},
+      {"subject": "Linear extensions"},
+      {"subject": "Balance constant"},
+      {"subject": "1/3-2/3 conjecture"},
+      {"subject": "Width four"},
+      {"subject": "Order polytopes"},
+      {"subject": "Positive association"},
+      {"subject": "Semiorders"},
+      {"subject": "Periodic orders"}
+    ],
+    "languages": [{"id": "eng"}],
+    "rights": [
+      {"id": "cc-by-4.0"},
+      {"id": "mit"}
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/zxcipo753/poset-width-four-one-third-two-thirds/tree/v1.0.0",
+        "scheme": "url",
+        "relation_type": {"id": "issupplementto"},
+        "resource_type": {"id": "software"}
+      }
+    ]
+  }
+}
